@@ -15,7 +15,7 @@
             {
                 // If the request is for the login path, skip JWT authentication
                 await _next(context);
-                return;
+                return; 
             }
             else
             {
